@@ -1,4 +1,3 @@
 # Ismert hibák
 ## Súlyos hibák
-### Nem lehet megadni az API kulcsot
-gdfgdfg
+### 1. Nem lehet megadni az API kulcsot
