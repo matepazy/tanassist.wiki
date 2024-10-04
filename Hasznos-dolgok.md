@@ -1,5 +1,3 @@
-# Hasznos dolgok
-
 ### Saját betűtípus (v1.2-től)
 1. Töltsd le a használandó betűtípust `.ttf` formátumba
 2. Keresd meg azt a mappát ahova a programot telepítetted. Alapértelmezett telepítési útvonal:
