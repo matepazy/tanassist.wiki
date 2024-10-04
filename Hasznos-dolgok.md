@@ -9,3 +9,4 @@ C:\Program Files (x86)\matepazy\TanAssist
 3. Másold be ide a betűtípusodat
 4. Töröld a `font.ttf` fájlt
 5. Nevezd át a betűtípusodat `font.ttf`-re
+
